@@ -250,7 +250,6 @@ async def cancel(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
 
 def main() -> None:
     """شروع به کار ربات."""
-    TOKEN = "8084416794:AAEdxhViOkbikQQyRBF2jZP8umF4dcaSnQ4" # توکن ربات خود را اینجا قرار دهید
     application = Application.builder().token(TOKEN).build()
 
     conv_handler = ConversationHandler(
@@ -271,4 +270,5 @@ def main() -> None:
     application.run_polling()
 
 if __name__ == "__main__":
+
     main()
